@@ -1,0 +1,1795 @@
+{
+  "counters": {
+    "report": 2
+  },
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin"
+    }
+  ],
+  "cities": [
+    {
+      "id": 1,
+      "name_en": "Karachi",
+      "name_ur": "کراچی",
+      "province": "Sindh"
+    },
+    {
+      "id": 2,
+      "name_en": "Lahore",
+      "name_ur": "لاہور",
+      "province": "Punjab"
+    },
+    {
+      "id": 3,
+      "name_en": "Islamabad",
+      "name_ur": "اسلام آباد",
+      "province": "ICT"
+    },
+    {
+      "id": 4,
+      "name_en": "Peshawar",
+      "name_ur": "پشاور",
+      "province": "KPK"
+    },
+    {
+      "id": 5,
+      "name_en": "Quetta",
+      "name_ur": "کوئٹہ",
+      "province": "Balochistan"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name_en": "Vegetables",
+      "name_ur": "سبزیاں"
+    },
+    {
+      "id": 2,
+      "name_en": "Fruits",
+      "name_ur": "پھل"
+    },
+    {
+      "id": 3,
+      "name_en": "Grocery",
+      "name_ur": "کریانہ"
+    },
+    {
+      "id": 4,
+      "name_en": "Meat & Dairy",
+      "name_ur": "گوشت اور ڈیری"
+    },
+    {
+      "id": 5,
+      "name_en": "Fuel & Utilities",
+      "name_ur": "ایندھن اور یوٹیلیٹی"
+    },
+    {
+      "id": 6,
+      "name_en": "Medicines",
+      "name_ur": "ادویات"
+    },
+    {
+      "id": 7,
+      "name_en": "Transport",
+      "name_ur": "ٹرانسپورٹ"
+    },
+    {
+      "id": 8,
+      "name_en": "Mobile & Education",
+      "name_ur": "موبائل اور تعلیم"
+    },
+    {
+      "id": 9,
+      "name_en": "Services",
+      "name_ur": "خدمات"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name_en": "Potato",
+      "name_ur": "آلو",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 1
+    },
+    {
+      "id": 2,
+      "name_en": "Onion",
+      "name_ur": "پیاز",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 1
+    },
+    {
+      "id": 3,
+      "name_en": "Banana",
+      "name_ur": "کیلا",
+      "unit_en": "dozen",
+      "unit_ur": "درجن",
+      "category_id": 2
+    },
+    {
+      "id": 4,
+      "name_en": "Wheat Flour (Atta)",
+      "name_ur": "آٹا",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 3
+    },
+    {
+      "id": 5,
+      "name_en": "Sugar (Cheeni)",
+      "name_ur": "چینی",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 3
+    },
+    {
+      "id": 6,
+      "name_en": "Rice (Chawal)",
+      "name_ur": "چاول",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 3
+    },
+    {
+      "id": 7,
+      "name_en": "Lentils (Daal)",
+      "name_ur": "دال",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 3
+    },
+    {
+      "id": 8,
+      "name_en": "Chicken Meat",
+      "name_ur": "مرغی گوشت",
+      "unit_en": "kg",
+      "unit_ur": "کلو",
+      "category_id": 4
+    },
+    {
+      "id": 9,
+      "name_en": "Milk",
+      "name_ur": "دودھ",
+      "unit_en": "liter",
+      "unit_ur": "لیٹر",
+      "category_id": 4
+    },
+    {
+      "id": 10,
+      "name_en": "Eggs",
+      "name_ur": "انڈے",
+      "unit_en": "dozen",
+      "unit_ur": "درجن",
+      "category_id": 4
+    },
+    {
+      "id": 11,
+      "name_en": "Petrol",
+      "name_ur": "پیٹرول",
+      "unit_en": "liter",
+      "unit_ur": "لیٹر",
+      "category_id": 5
+    },
+    {
+      "id": 12,
+      "name_en": "Diesel",
+      "name_ur": "ڈیزل",
+      "unit_en": "liter",
+      "unit_ur": "لیٹر",
+      "category_id": 5
+    },
+    {
+      "id": 13,
+      "name_en": "Electricity",
+      "name_ur": "بجلی",
+      "unit_en": "unit",
+      "unit_ur": "یونٹ",
+      "category_id": 5
+    },
+    {
+      "id": 14,
+      "name_en": "Gas",
+      "name_ur": "گیس",
+      "unit_en": "unit",
+      "unit_ur": "یونٹ",
+      "category_id": 5
+    },
+    {
+      "id": 15,
+      "name_en": "Electrician Service",
+      "name_ur": "الیکٹریشن سروس",
+      "unit_en": "visit",
+      "unit_ur": "وزٹ",
+      "category_id": 9
+    },
+    {
+      "id": 16,
+      "name_en": "Plumber Service",
+      "name_ur": "پلمبر سروس",
+      "unit_en": "visit",
+      "unit_ur": "وزٹ",
+      "category_id": 9
+    },
+    {
+      "id": 17,
+      "name_en": "Barber Haircut",
+      "name_ur": "حجامت",
+      "unit_en": "service",
+      "unit_ur": "سروس",
+      "category_id": 9
+    }
+  ],
+  "prices": [
+    {
+      "id": 1,
+      "city_id": 1,
+      "item_id": 1,
+      "price": 125,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 2,
+      "city_id": 1,
+      "item_id": 1,
+      "price": 128,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 3,
+      "city_id": 1,
+      "item_id": 2,
+      "price": 150,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 4,
+      "city_id": 1,
+      "item_id": 2,
+      "price": 153,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 5,
+      "city_id": 1,
+      "item_id": 3,
+      "price": 175,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 6,
+      "city_id": 1,
+      "item_id": 3,
+      "price": 178,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 7,
+      "city_id": 1,
+      "item_id": 4,
+      "price": 200,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 8,
+      "city_id": 1,
+      "item_id": 4,
+      "price": 203,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 9,
+      "city_id": 1,
+      "item_id": 5,
+      "price": 225,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 10,
+      "city_id": 1,
+      "item_id": 5,
+      "price": 228,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 11,
+      "city_id": 1,
+      "item_id": 6,
+      "price": 250,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 12,
+      "city_id": 1,
+      "item_id": 6,
+      "price": 253,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 13,
+      "city_id": 1,
+      "item_id": 7,
+      "price": 275,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 14,
+      "city_id": 1,
+      "item_id": 7,
+      "price": 278,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 15,
+      "city_id": 1,
+      "item_id": 8,
+      "price": 300,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 16,
+      "city_id": 1,
+      "item_id": 8,
+      "price": 303,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 17,
+      "city_id": 1,
+      "item_id": 9,
+      "price": 325,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 18,
+      "city_id": 1,
+      "item_id": 9,
+      "price": 328,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 19,
+      "city_id": 1,
+      "item_id": 10,
+      "price": 350,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 20,
+      "city_id": 1,
+      "item_id": 10,
+      "price": 353,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 21,
+      "city_id": 1,
+      "item_id": 11,
+      "price": 375,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 22,
+      "city_id": 1,
+      "item_id": 11,
+      "price": 378,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 23,
+      "city_id": 1,
+      "item_id": 12,
+      "price": 400,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 24,
+      "city_id": 1,
+      "item_id": 12,
+      "price": 403,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 25,
+      "city_id": 1,
+      "item_id": 13,
+      "price": 425,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 26,
+      "city_id": 1,
+      "item_id": 13,
+      "price": 428,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 27,
+      "city_id": 1,
+      "item_id": 14,
+      "price": 450,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 28,
+      "city_id": 1,
+      "item_id": 14,
+      "price": 453,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 29,
+      "city_id": 1,
+      "item_id": 15,
+      "price": 475,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 30,
+      "city_id": 1,
+      "item_id": 15,
+      "price": 478,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 31,
+      "city_id": 1,
+      "item_id": 16,
+      "price": 500,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 32,
+      "city_id": 1,
+      "item_id": 16,
+      "price": 503,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 33,
+      "city_id": 1,
+      "item_id": 17,
+      "price": 525,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 34,
+      "city_id": 1,
+      "item_id": 17,
+      "price": 528,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 35,
+      "city_id": 2,
+      "item_id": 1,
+      "price": 128,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 36,
+      "city_id": 2,
+      "item_id": 1,
+      "price": 131,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 37,
+      "city_id": 2,
+      "item_id": 2,
+      "price": 153,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 38,
+      "city_id": 2,
+      "item_id": 2,
+      "price": 156,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 39,
+      "city_id": 2,
+      "item_id": 3,
+      "price": 178,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 40,
+      "city_id": 2,
+      "item_id": 3,
+      "price": 181,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 41,
+      "city_id": 2,
+      "item_id": 4,
+      "price": 203,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 42,
+      "city_id": 2,
+      "item_id": 4,
+      "price": 206,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 43,
+      "city_id": 2,
+      "item_id": 5,
+      "price": 228,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 44,
+      "city_id": 2,
+      "item_id": 5,
+      "price": 231,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 45,
+      "city_id": 2,
+      "item_id": 6,
+      "price": 253,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 46,
+      "city_id": 2,
+      "item_id": 6,
+      "price": 256,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 47,
+      "city_id": 2,
+      "item_id": 7,
+      "price": 278,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 48,
+      "city_id": 2,
+      "item_id": 7,
+      "price": 281,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 49,
+      "city_id": 2,
+      "item_id": 8,
+      "price": 303,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 50,
+      "city_id": 2,
+      "item_id": 8,
+      "price": 306,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 51,
+      "city_id": 2,
+      "item_id": 9,
+      "price": 328,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 52,
+      "city_id": 2,
+      "item_id": 9,
+      "price": 331,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 53,
+      "city_id": 2,
+      "item_id": 10,
+      "price": 353,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 54,
+      "city_id": 2,
+      "item_id": 10,
+      "price": 356,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 55,
+      "city_id": 2,
+      "item_id": 11,
+      "price": 378,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 56,
+      "city_id": 2,
+      "item_id": 11,
+      "price": 381,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 57,
+      "city_id": 2,
+      "item_id": 12,
+      "price": 403,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 58,
+      "city_id": 2,
+      "item_id": 12,
+      "price": 406,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 59,
+      "city_id": 2,
+      "item_id": 13,
+      "price": 428,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 60,
+      "city_id": 2,
+      "item_id": 13,
+      "price": 431,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 61,
+      "city_id": 2,
+      "item_id": 14,
+      "price": 453,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 62,
+      "city_id": 2,
+      "item_id": 14,
+      "price": 456,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 63,
+      "city_id": 2,
+      "item_id": 15,
+      "price": 478,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 64,
+      "city_id": 2,
+      "item_id": 15,
+      "price": 481,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 65,
+      "city_id": 2,
+      "item_id": 16,
+      "price": 503,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 66,
+      "city_id": 2,
+      "item_id": 16,
+      "price": 506,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 67,
+      "city_id": 2,
+      "item_id": 17,
+      "price": 528,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 68,
+      "city_id": 2,
+      "item_id": 17,
+      "price": 531,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 69,
+      "city_id": 3,
+      "item_id": 1,
+      "price": 131,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 70,
+      "city_id": 3,
+      "item_id": 1,
+      "price": 134,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 71,
+      "city_id": 3,
+      "item_id": 2,
+      "price": 156,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 72,
+      "city_id": 3,
+      "item_id": 2,
+      "price": 159,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 73,
+      "city_id": 3,
+      "item_id": 3,
+      "price": 181,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 74,
+      "city_id": 3,
+      "item_id": 3,
+      "price": 184,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 75,
+      "city_id": 3,
+      "item_id": 4,
+      "price": 206,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 76,
+      "city_id": 3,
+      "item_id": 4,
+      "price": 209,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 77,
+      "city_id": 3,
+      "item_id": 5,
+      "price": 231,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 78,
+      "city_id": 3,
+      "item_id": 5,
+      "price": 234,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 79,
+      "city_id": 3,
+      "item_id": 6,
+      "price": 256,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 80,
+      "city_id": 3,
+      "item_id": 6,
+      "price": 259,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 81,
+      "city_id": 3,
+      "item_id": 7,
+      "price": 281,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 82,
+      "city_id": 3,
+      "item_id": 7,
+      "price": 284,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 83,
+      "city_id": 3,
+      "item_id": 8,
+      "price": 306,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 84,
+      "city_id": 3,
+      "item_id": 8,
+      "price": 309,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 85,
+      "city_id": 3,
+      "item_id": 9,
+      "price": 331,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 86,
+      "city_id": 3,
+      "item_id": 9,
+      "price": 334,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 87,
+      "city_id": 3,
+      "item_id": 10,
+      "price": 356,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 88,
+      "city_id": 3,
+      "item_id": 10,
+      "price": 359,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 89,
+      "city_id": 3,
+      "item_id": 11,
+      "price": 381,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 90,
+      "city_id": 3,
+      "item_id": 11,
+      "price": 384,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 91,
+      "city_id": 3,
+      "item_id": 12,
+      "price": 406,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 92,
+      "city_id": 3,
+      "item_id": 12,
+      "price": 409,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 93,
+      "city_id": 3,
+      "item_id": 13,
+      "price": 431,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 94,
+      "city_id": 3,
+      "item_id": 13,
+      "price": 434,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 95,
+      "city_id": 3,
+      "item_id": 14,
+      "price": 456,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 96,
+      "city_id": 3,
+      "item_id": 14,
+      "price": 459,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 97,
+      "city_id": 3,
+      "item_id": 15,
+      "price": 481,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 98,
+      "city_id": 3,
+      "item_id": 15,
+      "price": 484,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 99,
+      "city_id": 3,
+      "item_id": 16,
+      "price": 506,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 100,
+      "city_id": 3,
+      "item_id": 16,
+      "price": 509,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 101,
+      "city_id": 3,
+      "item_id": 17,
+      "price": 531,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 102,
+      "city_id": 3,
+      "item_id": 17,
+      "price": 534,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 103,
+      "city_id": 4,
+      "item_id": 1,
+      "price": 134,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 104,
+      "city_id": 4,
+      "item_id": 1,
+      "price": 137,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 105,
+      "city_id": 4,
+      "item_id": 2,
+      "price": 159,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 106,
+      "city_id": 4,
+      "item_id": 2,
+      "price": 162,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 107,
+      "city_id": 4,
+      "item_id": 3,
+      "price": 184,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 108,
+      "city_id": 4,
+      "item_id": 3,
+      "price": 187,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 109,
+      "city_id": 4,
+      "item_id": 4,
+      "price": 209,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 110,
+      "city_id": 4,
+      "item_id": 4,
+      "price": 212,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 111,
+      "city_id": 4,
+      "item_id": 5,
+      "price": 234,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 112,
+      "city_id": 4,
+      "item_id": 5,
+      "price": 237,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 113,
+      "city_id": 4,
+      "item_id": 6,
+      "price": 259,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 114,
+      "city_id": 4,
+      "item_id": 6,
+      "price": 262,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 115,
+      "city_id": 4,
+      "item_id": 7,
+      "price": 284,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 116,
+      "city_id": 4,
+      "item_id": 7,
+      "price": 287,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 117,
+      "city_id": 4,
+      "item_id": 8,
+      "price": 309,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 118,
+      "city_id": 4,
+      "item_id": 8,
+      "price": 312,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 119,
+      "city_id": 4,
+      "item_id": 9,
+      "price": 334,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 120,
+      "city_id": 4,
+      "item_id": 9,
+      "price": 337,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 121,
+      "city_id": 4,
+      "item_id": 10,
+      "price": 359,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 122,
+      "city_id": 4,
+      "item_id": 10,
+      "price": 362,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 123,
+      "city_id": 4,
+      "item_id": 11,
+      "price": 384,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 124,
+      "city_id": 4,
+      "item_id": 11,
+      "price": 387,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 125,
+      "city_id": 4,
+      "item_id": 12,
+      "price": 409,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 126,
+      "city_id": 4,
+      "item_id": 12,
+      "price": 412,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 127,
+      "city_id": 4,
+      "item_id": 13,
+      "price": 434,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 128,
+      "city_id": 4,
+      "item_id": 13,
+      "price": 437,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 129,
+      "city_id": 4,
+      "item_id": 14,
+      "price": 459,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 130,
+      "city_id": 4,
+      "item_id": 14,
+      "price": 462,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 131,
+      "city_id": 4,
+      "item_id": 15,
+      "price": 484,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 132,
+      "city_id": 4,
+      "item_id": 15,
+      "price": 487,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 133,
+      "city_id": 4,
+      "item_id": 16,
+      "price": 509,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 134,
+      "city_id": 4,
+      "item_id": 16,
+      "price": 512,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 135,
+      "city_id": 4,
+      "item_id": 17,
+      "price": 534,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 136,
+      "city_id": 4,
+      "item_id": 17,
+      "price": 537,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 137,
+      "city_id": 5,
+      "item_id": 1,
+      "price": 137,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 138,
+      "city_id": 5,
+      "item_id": 1,
+      "price": 140,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 139,
+      "city_id": 5,
+      "item_id": 2,
+      "price": 162,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 140,
+      "city_id": 5,
+      "item_id": 2,
+      "price": 165,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 141,
+      "city_id": 5,
+      "item_id": 3,
+      "price": 187,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 142,
+      "city_id": 5,
+      "item_id": 3,
+      "price": 190,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 143,
+      "city_id": 5,
+      "item_id": 4,
+      "price": 212,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 144,
+      "city_id": 5,
+      "item_id": 4,
+      "price": 215,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 145,
+      "city_id": 5,
+      "item_id": 5,
+      "price": 237,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 146,
+      "city_id": 5,
+      "item_id": 5,
+      "price": 240,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 147,
+      "city_id": 5,
+      "item_id": 6,
+      "price": 262,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 148,
+      "city_id": 5,
+      "item_id": 6,
+      "price": 265,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 149,
+      "city_id": 5,
+      "item_id": 7,
+      "price": 287,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 150,
+      "city_id": 5,
+      "item_id": 7,
+      "price": 290,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 151,
+      "city_id": 5,
+      "item_id": 8,
+      "price": 312,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 152,
+      "city_id": 5,
+      "item_id": 8,
+      "price": 315,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 153,
+      "city_id": 5,
+      "item_id": 9,
+      "price": 337,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 154,
+      "city_id": 5,
+      "item_id": 9,
+      "price": 340,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 155,
+      "city_id": 5,
+      "item_id": 10,
+      "price": 362,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 156,
+      "city_id": 5,
+      "item_id": 10,
+      "price": 365,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 157,
+      "city_id": 5,
+      "item_id": 11,
+      "price": 387,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 158,
+      "city_id": 5,
+      "item_id": 11,
+      "price": 390,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 159,
+      "city_id": 5,
+      "item_id": 12,
+      "price": 412,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 160,
+      "city_id": 5,
+      "item_id": 12,
+      "price": 415,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 161,
+      "city_id": 5,
+      "item_id": 13,
+      "price": 437,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 162,
+      "city_id": 5,
+      "item_id": 13,
+      "price": 440,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 163,
+      "city_id": 5,
+      "item_id": 14,
+      "price": 462,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 164,
+      "city_id": 5,
+      "item_id": 14,
+      "price": 465,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 165,
+      "city_id": 5,
+      "item_id": 15,
+      "price": 487,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 166,
+      "city_id": 5,
+      "item_id": 15,
+      "price": 490,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 167,
+      "city_id": 5,
+      "item_id": 16,
+      "price": 512,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 168,
+      "city_id": 5,
+      "item_id": 16,
+      "price": 515,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    },
+    {
+      "id": 169,
+      "city_id": 5,
+      "item_id": 17,
+      "price": 537,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-02-28"
+    },
+    {
+      "id": 170,
+      "city_id": 5,
+      "item_id": 17,
+      "price": 540,
+      "source_label": "DC Office / Government Rate List",
+      "source_url": "https://example.gov.pk/rates",
+      "effective_date": "2026-03-01"
+    }
+  ],
+  "searches": [
+    {
+      "query": "atta",
+      "city_id": 1,
+      "item_id": 4,
+      "created_at": "2026-03-01T07:24:24.052Z"
+    },
+    {
+      "query": "آٹا",
+      "city_id": 1,
+      "item_id": 4,
+      "created_at": "2026-03-01T07:24:50.368Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "city_id": 1,
+      "item_id": null,
+      "reported_price": null,
+      "official_price": null,
+      "shop_name": null,
+      "area": "Gulshan",
+      "complaint_text": "Test complaint",
+      "photo_url": null,
+      "location_lat": null,
+      "location_lng": null,
+      "status": "pending",
+      "created_at": "2026-03-01T07:24:24.094Z",
+      "verified_by": null,
+      "verified_at": null
+    }
+  ]
+}
