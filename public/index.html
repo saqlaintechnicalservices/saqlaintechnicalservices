@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qeemat.pk | سرکاری نرخ کی تصدیق</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Qeemat.pk</h1>
+      <p id="tagline">سرکاری قیمت چیک کریں — دکاندار کی اوور پرائسنگ سے بچیں</p>
+    </div>
+    <button id="langToggle" class="btn ghost">English</button>
+  </header>
+
+  <main class="container">
+    <section class="card search-card">
+      <h2 data-i18n="searchTitle">قیمت تلاش کریں</h2>
+      <div class="grid-2">
+        <label>
+          <span data-i18n="cityLabel">شہر منتخب کریں</span>
+          <select id="citySelect"></select>
+        </label>
+        <label>
+          <span data-i18n="searchLabel">آئٹم تلاش کریں</span>
+          <input id="searchInput" placeholder="جیسے آٹا، چینی، پیٹرول" />
+        </label>
+      </div>
+      <button id="searchBtn" class="btn">تلاش کریں</button>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="reportTitle">اوور پرائسنگ رپورٹ کریں</h2>
+      <form id="reportForm" class="grid-2">
+        <input type="text" name="shop_name" placeholder="دکان کا نام (اختیاری)" />
+        <input type="text" name="area" placeholder="علاقہ" />
+        <input type="number" step="0.01" name="reported_price" placeholder="وصول شدہ قیمت" />
+        <input type="number" step="0.01" name="official_price" placeholder="سرکاری قیمت" />
+        <input type="url" name="photo_url" placeholder="تصویر کا لنک (اختیاری)" />
+        <textarea name="complaint_text" required placeholder="شکایت کی تفصیل"></textarea>
+        <button class="btn" type="submit">شکایت جمع کروائیں</button>
+      </form>
+      <p class="muted" data-i18n="reportHint">لوکیشن براہِ راست شیئر کرنے کیلئے براؤزر اجازت دے تو lat/lng خود شامل ہو جائے گا۔</p>
+    </section>
+
+    <section class="card">
+      <h2>Admin Dashboard</h2>
+      <div id="adminLoginWrap" class="grid-2">
+        <input id="adminUser" placeholder="admin username" value="admin" />
+        <input id="adminPass" type="password" placeholder="password" value="admin123" />
+        <button id="adminLoginBtn" class="btn">Login</button>
+      </div>
+      <div id="adminPanel" class="hidden">
+        <h3>Analytics</h3>
+        <pre id="analytics"></pre>
+        <h3>Reports</h3>
+        <div id="adminReports"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Official Source: DC Office / Government Rate List</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

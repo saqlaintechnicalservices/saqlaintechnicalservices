@@ -1,0 +1,12 @@
+{
+  "name": "qeemat-pk",
+  "version": "1.0.0",
+  "description": "Qeemat.pk - Government trusted price verification app for Pakistan",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}
